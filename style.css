@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: Roboto;
+}
+.hero-image {
+    width: 400px;
+}
+.header {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #1F2937;
+    padding: 16px 0px;
+}
+.links-list {
+    display: flex;
+    gap: 32px;
+    width: 400px;
+}
+.link {
+    text-decoration: none;
+    color: #E5E7EB;
+}
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+.logo-text {
+    font-size: 24px;
+    color: #F9FAF8;
+    width: 500px;
+}
+.hero-text {
+    background-color: #1F2937;
+    display: flex;
+    justify-content: space-evenly;
+    padding: 36px 0px;
+    gap: 16px;
+}
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    width: 500px;
+    gap: 16px;
+}
+h1 {
+    color: #F9FAF8;
+    font-weight: 900px;
+    font-size: 48px;
+}
+
+.hero-txt-con {
+    color: #E5E7EB;
+    font-size: 18px;
+}
+.top {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+.button {
+    max-width: 100px;
+    background-color: #3882F6;
+    border-radius: 5px;
+    padding:5px;
+    color: #E5E7EB;
+    border: none;
+}
+h3 {
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    font-size: 36px;
+    color: #1f2937;
+}
+
+.content-image {
+    height: 150px;
+    width: 150px;
+    border: 3px solid #3882F6;
+    border-radius: 8px;
+}
+.content {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 10px 250px;
+}
+.img-txt {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    width: 150px;
+    gap: 8px;
+    text-align: center;
+    font-size: 18px;
+    color: #595a5a;
+}
+.customer-review {
+    margin-top: 50px;
+    background-color: #E5E7EB;
+    padding: 150px 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.quote-text {
+    color: #1F2937;
+    font-size: 36px;
+    font-weight: lighter;
+}
+.name-reviewer {
+    align-self:flex-end;
+}
+
+.call-for-act {
+    background-color: #3882F6;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 30px;
+    width: 800px;
+    margin: 50px auto;
+    border-radius: 5px;
+}
+.call-for-act-head {
+    color: #F9FAF8;
+    font-weight: bold;
+    font-size: 18px;
+}
+.call-for-act-content {
+    color: #E5E7EB;
+    font-size: 16px;
+}
+.call-for-act-button {
+    background-color: #3882F6;
+    border: 2px solid #E5E7EB;
+    padding: 5px;
+    border-radius: 5px;
+    color: #E5E7EB;
+}
+
+.footer {
+    padding: 30px;
+    background-color: #1F2937;
+    color: #F9FAF8;
+    text-align: center;
+}
